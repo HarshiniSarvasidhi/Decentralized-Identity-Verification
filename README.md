@@ -345,4 +345,7 @@ contract DecentralizedIdentityVerification {
         return bytes(identities[_user].name).length > 0;
     }
 }
+CONTRACT :
+<img width="1920" height="1080" alt="Screenshot 2025-09-10 134500" src="https://github.com/user-attachments/assets/5da93830-1701-49a8-ab7f-45b89de80c1e" />
+
 
