@@ -1,24 +1,4 @@
-🎯 Project Title: Decentralized Identity Verification
-📁 Complete Project Structure:
-DecentralizedIdentityVerification/
-├── DecentralizedIdentityVerification.sol    (Smart Contract)
-└── README.md                                (Documentation)
-🔧 3 Core Functions Delivered:
-1. createIdentity()
 
-Users create their decentralized digital identity
-Stores name and hashed personal data on-chain
-Privacy-preserving with off-chain data storage
-
-2. issueCredential()
-
-Authorized institutions issue verifiable credentials
-Supports 5 credential types (Education, Employment, Government, Professional, Custom)
-Includes expiration handling and tamper-proof records
-
-3. verifyIdentity()
-
-Trustless verification of identities and credentials
 Batch verification of multiple credentials
 Automatic status updates and audit trails
 
